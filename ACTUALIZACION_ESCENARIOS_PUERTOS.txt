@@ -1,0 +1,6 @@
+Actualización: nueve escenarios nuevos distribuidos en tres ejercicios.
+Se conservan los diez escenarios anteriores.
+Fuentes: nueve archivos XLS suministrados; 306 celdas por escenario y siete indicadores.
+Se conservan geometrías y códigos de celda de results.json original tras validar coincidencia.
+IMPORTANTE: comparar efectos con bases de referencia diferentes no representa una diferencia de niveles del modelo.
+Para ver la web, servir esta carpeta con un servidor estático (GitHub Pages o python -m http.server).
