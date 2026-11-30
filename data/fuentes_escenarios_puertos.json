@@ -1,0 +1,155 @@
+[
+  {
+    "archivo": "efecto_puerto_quetzal.xls",
+    "escenario": "quetzal",
+    "nombre": "Puerto Quetzal",
+    "ejercicio": "Puertos · frente a escenario sin puertos",
+    "filas": 306,
+    "indicadores": [
+      "l",
+      "realgdp",
+      "tau",
+      "u",
+      "total_trade",
+      "openness",
+      "w"
+    ],
+    "referencia": "Escenario sin puertos"
+  },
+  {
+    "archivo": "efecto_puerto_sto_tomas.xls",
+    "escenario": "sto_tomas",
+    "nombre": "Puerto Santo Tomás",
+    "ejercicio": "Puertos · frente a escenario sin puertos",
+    "filas": 306,
+    "indicadores": [
+      "l",
+      "realgdp",
+      "tau",
+      "u",
+      "total_trade",
+      "openness",
+      "w"
+    ],
+    "referencia": "Escenario sin puertos"
+  },
+  {
+    "archivo": "efecto_puertos.xls",
+    "escenario": "puertos",
+    "nombre": "Puerto Quetzal + Santo Tomás",
+    "ejercicio": "Puertos · frente a escenario sin puertos",
+    "filas": 306,
+    "indicadores": [
+      "l",
+      "realgdp",
+      "tau",
+      "u",
+      "total_trade",
+      "openness",
+      "w"
+    ],
+    "referencia": "Escenario sin puertos"
+  },
+  {
+    "archivo": "efecto_conj_c09_quetzal.xls",
+    "escenario": "conj_c09_quetzal",
+    "nombre": "CA-09 + Puerto Quetzal",
+    "ejercicio": "CA-09 y Quetzal · frente a escenario sin puertos",
+    "filas": 306,
+    "indicadores": [
+      "l",
+      "realgdp",
+      "tau",
+      "u",
+      "total_trade",
+      "openness",
+      "w"
+    ],
+    "referencia": "Escenario sin puertos"
+  },
+  {
+    "archivo": "efecto_conj_c09_quetzal_60.xls",
+    "escenario": "conj_c09_quetzal_60",
+    "nombre": "CA-09 + Quetzal · costo −60%",
+    "ejercicio": "CA-09 y Quetzal · frente a escenario sin puertos",
+    "filas": 306,
+    "indicadores": [
+      "l",
+      "realgdp",
+      "tau",
+      "u",
+      "total_trade",
+      "openness",
+      "w"
+    ],
+    "referencia": "Escenario sin puertos"
+  },
+  {
+    "archivo": "efecto_conj_c09_quetzal_75.xls",
+    "escenario": "conj_c09_quetzal_75",
+    "nombre": "CA-09 + Quetzal · costo −75%",
+    "ejercicio": "CA-09 y Quetzal · frente a escenario sin puertos",
+    "filas": 306,
+    "indicadores": [
+      "l",
+      "realgdp",
+      "tau",
+      "u",
+      "total_trade",
+      "openness",
+      "w"
+    ],
+    "referencia": "Escenario sin puertos"
+  },
+  {
+    "archivo": "efecto_c09.xls",
+    "escenario": "c09",
+    "nombre": "CA-09 + Quetzal · efecto adicional",
+    "ejercicio": "CA-09 y Quetzal · frente a escenario con Quetzal",
+    "filas": 306,
+    "indicadores": [
+      "l",
+      "realgdp",
+      "tau",
+      "u",
+      "total_trade",
+      "openness",
+      "w"
+    ],
+    "referencia": "Escenario con Puerto Quetzal"
+  },
+  {
+    "archivo": "efecto_c09_60per.xls",
+    "escenario": "c09_60per",
+    "nombre": "CA-09 + Quetzal · costo −60% · efecto adicional",
+    "ejercicio": "CA-09 y Quetzal · frente a escenario con Quetzal",
+    "filas": 306,
+    "indicadores": [
+      "l",
+      "realgdp",
+      "tau",
+      "u",
+      "total_trade",
+      "openness",
+      "w"
+    ],
+    "referencia": "Escenario con Puerto Quetzal"
+  },
+  {
+    "archivo": "efecto_c09_75per.xls",
+    "escenario": "c09_75per",
+    "nombre": "CA-09 + Quetzal · costo −75% · efecto adicional",
+    "ejercicio": "CA-09 y Quetzal · frente a escenario con Quetzal",
+    "filas": 306,
+    "indicadores": [
+      "l",
+      "realgdp",
+      "tau",
+      "u",
+      "total_trade",
+      "openness",
+      "w"
+    ],
+    "referencia": "Escenario con Puerto Quetzal"
+  }
+]
